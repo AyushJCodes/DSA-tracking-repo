@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -33,6 +34,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0189-rotate-array) |
 ## Bit Manipulation
@@ -54,4 +56,8 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0350-intersection-of-two-arrays-ii) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
