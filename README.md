@@ -10,6 +10,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Two Pointers
@@ -17,6 +18,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Dynamic Programming
