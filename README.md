@@ -9,11 +9,13 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -31,4 +33,16 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0136-single-number) |
+## Hash Table
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
+## Sorting
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
