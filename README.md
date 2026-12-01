@@ -20,6 +20,7 @@
 | [0905-sort-array-by-parity](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0905-sort-array-by-parity) |
 | [0941-valid-mountain-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Two Pointers
@@ -72,8 +73,17 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1051-height-checker) |
 ## Matrix
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0048-rotate-image) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
