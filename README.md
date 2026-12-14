@@ -132,4 +132,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/AyushJCodes/DSA-tracking-repo/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
